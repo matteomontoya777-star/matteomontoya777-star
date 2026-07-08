@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hola, soy Mateo Montoya 👋
 
-<!--
-**matteomontoya777-star/matteomontoya777-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Automation Engineer | RPA · Python · Intelligent Automation
 
-Here are some ideas to get you started:
+Soy Automation Engineer con experiencia en el análisis, diseño e implementación de soluciones de automatización para procesos empresariales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+He trabajado desarrollando soluciones que integran sistemas empresariales, bases de datos y APIs, utilizando tecnologías como UiPath, Power Platform y Python.
+
+Me interesa comprender cómo funciona un proceso antes de automatizarlo y construir soluciones escalables, mantenibles y alineadas con las necesidades del negocio.
+
+## Áreas de enfoque
+
+- Automatización de procesos empresariales
+- RPA e Intelligent Automation
+- Integración de sistemas y APIs
+- Desarrollo con Python
+- Power Platform
+- IA aplicada a procesos de negocio
+
+## Tecnologías
+
+**Automatización:** UiPath · Power Automate · Power Apps
+
+**Desarrollo:** Python · TypeScript · JavaScript
+
+**Datos e integraciones:** SQL Server · REST APIs · JSON · Supabase
+
+**Herramientas:** Git · GitHub · n8n · Postman
+
+## Proyectos destacados
+
+En mis repositorios comparto proyectos relacionados con automatización, desarrollo e integración de sistemas.
+
+Para conocer los proyectos con mayor detalle, incluyendo el problema, la arquitectura, las decisiones técnicas y los resultados:
+
+🌐 **[Visita mi portafolio profesional](https://mateomontoyaplataforma.vercel.app/)**
+
+## Contacto
+
+- 💼 **[LinkedIn](https://www.linkedin.com/in/mateomontoyapalacio/)**
+- 🌐 **[Portafolio](https://mateomontoyaplataforma.vercel.app/)**
